@@ -1,4 +1,4 @@
-ENTRY_LINE = "I asked my smart speaker to play something relaxing, and it queued my bank hold music — first time all year I felt nothing about my account."
+ENTRY_LINE = "I asked my group chat to proofread one sentence, and by noon they had diagnosed my tone, corrected my childhood, and elected a new moderator."
 
 def write_entry():
     import os
